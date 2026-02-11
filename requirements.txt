@@ -1,0 +1,10 @@
+langchain
+wikipedia
+langchain_community
+langchain_openai
+langchain_anthropic
+python_dotenv
+pydantic
+duckduckgo-search
+langgraph
+langchain_mcp_adapters
